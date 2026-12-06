@@ -4,7 +4,7 @@ This project predicts **in-hospital mortality for ICU patients** using structure
 
 ---
 
-## 📊 Project Overview
+## Project Overview
 
 Early prediction of patient mortality in Intensive Care Units (ICU) can support clinical decision-making and improve patient outcomes.
 
