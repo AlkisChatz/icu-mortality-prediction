@@ -17,7 +17,7 @@ This project:
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 
 ```bash
@@ -32,14 +32,14 @@ icu-mortality-prediction/
 
 ---
 
-## 🧠 Models Used
+## Models Used
 
 - Logistic Regression (baseline, interpretable)
 - XGBoost (gradient boosting, high performance)
 
 ---
 
-## 📈 Evaluation Metrics
+## Evaluation Metrics
 
 - Accuracy
 - ROC-AUC
@@ -49,13 +49,13 @@ icu-mortality-prediction/
 
 ---
 
-## 🔍 Explainability
+## Explainability
 
 The best-performing model is analyzed using **SHAP (SHapley Additive Explanations)** to identify which clinical features most influence mortality prediction.
 
 ---
 
-## ⚙️ Installation
+## Installation
 
 Requires:
 - Python 3.9+
